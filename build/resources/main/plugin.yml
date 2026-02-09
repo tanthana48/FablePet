@@ -1,0 +1,20 @@
+name: FablePet
+version: 1.0
+main: gg.tan.fablepet.FablePet
+api-version: '1.21'
+description: Fable Pet Plugin
+author: Tan
+
+depend:
+  - packetevents
+  - MythicMobs
+
+commands:
+  fablepet:
+    description: Main command for FablePet
+    usage: /fablepet help
+    permission: fablepet.admin
+
+permissions:
+  fablepet.admin:
+    default: op

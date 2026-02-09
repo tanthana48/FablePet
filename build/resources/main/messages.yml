@@ -1,0 +1,58 @@
+prefix: "<gradient:#F6D365:#FDA085><bold>FablePet</bold></gradient> <dark_gray>»</dark_gray>"
+
+no_permission: "<red>You do not have permission.</red>"
+player_not_found: "<red>Player not found:</red> <gray>{player}</gray>"
+invalid_amount: "<red>Invalid amount.</red>"
+invalid_key: "<red>Invalid key:</red> <gray>{key}</gray>"
+
+reloaded: "<green>Reloaded configs.</green>"
+
+give_success: "<green>Gave</green> <yellow>{amount}</yellow> <aqua>{item}</aqua> <green>to</green> <yellow>{player}</yellow><green>.</green>"
+
+sanctuary_placed: "<green>Sanctuary created.</green> <gray>(Lv.{level})</gray>"
+sanctuary_place_denied: "<red>You already have a Sanctuary.</red>"
+sanctuary_not_owner: "<red>This Sanctuary is not yours.</red>"
+sanctuary_readonly: "<yellow>You are viewing this Sanctuary in read-only mode.</yellow>"
+sanctuary_removed: "<green>Sanctuary removed.</green> <gray>(Totem returned, Lv.{level})</gray>"
+sanctuary_remove_failed: "<red>Failed to remove Sanctuary.</red>"
+
+incubator_only_eggs: "<red>Only egg items can be placed in the incubator.</red>"
+incubator_wait_confirm: "<yellow>Egg ready. Click Confirm to start incubation.</yellow>"
+incubator_started: "<green>Incubation started.</green>"
+incubator_confirm_failed: "<red>Cannot start incubation.</red>"
+incubator_canceled: "<gray>Incubation canceled.</gray>"
+incubator_cancel_failed: "<red>Cannot cancel right now.</red>"
+incubator_collect_failed: "<red>Cannot collect right now.</red>"
+incubator_collected_pet_item: "<green>Hatched!</green> <yellow>You received a Pet Item.</yellow> <gray>Register it at your Sanctuary.</gray>"
+
+pet_register_only_pet_items: "<red>Only pet items can be registered here.</red>"
+pet_register_ready: "<yellow>Pet item ready. Click Register.</yellow>"
+pet_register_need_sanctuary: "<red>You must be in a Sanctuary context to register.</red>"
+pet_register_no_item: "<red>Place a pet item into the register slot first.</red>"
+pet_register_invalid_item: "<red>Invalid pet item.</red>"
+pet_register_failed: "<red>Failed to register. (Already registered or invalid state)</red>"
+pet_registered: "<green>Pet registered!</green>"
+
+pet_need_sanctuary_context: "<red>You must open this from your Sanctuary.</red>"
+
+pet_resident_activated: "<green>Resident activated.</green>"
+pet_resident_activate_failed: "<red>Cannot activate resident (cap reached or invalid state).</red>"
+pet_resident_deactivated: "<gray>Resident deactivated.</gray>"
+pet_resident_deactivate_failed: "<red>Cannot deactivate resident.</red>"
+
+pet_companion_set: "<green>Companion set.</green>"
+pet_companion_set_failed: "<red>Cannot set companion (must be active resident + energy gate).</red>"
+pet_companion_unset: "<gray>Companion returned.</gray>"
+pet_companion_unset_failed: "<red>No companion to unset.</red>"
+
+pet_unreg_need_token: "<red>You need a Pet Unregister Token.</red>"
+pet_unreg_failed: "<red>Failed to unregister pet.</red>"
+pet_unregistered: "<yellow>Pet unregistered.</yellow> <gray>You received its Pet Item.</gray>"
+
+usage: |-
+  <gray>/fablepet help</gray>
+  <gray>/fablepet reload</gray>
+  <gray>/fablepet give totem <player> [level]</gray>
+  <gray>/fablepet give egg <eggKey> <player> [amount]</gray>
+  <gray>/fablepet give scroll <skillKey> <player> [amount]</gray>
+  <gray>/fablepet give equip <equipKey> <player> [amount]</gray>

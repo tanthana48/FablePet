@@ -1,0 +1,26 @@
+items:
+  sanctuary_totem:
+    material: TOTEM_OF_UNDYING
+    custom_model_data: 10001
+    name: "<gold><bold>Sanctuary Totem</bold></gold>"
+    lore:
+      - "<gray>Place to create your Sanctuary.</gray>"
+      - "<dark_gray>Level is stored in PDC.</dark_gray>"
+    flags: ["HIDE_ATTRIBUTES"]
+
+  "egg:starter":
+    material: EGG
+    custom_model_data: 11001
+    name: "<aqua><bold>Starter Egg</bold></aqua>"
+    lore:
+      - "<gray>Starter egg.</gray>"
+    flags: ["HIDE_ATTRIBUTES"]
+
+  pet_unregister_token:
+    material: TRIPWIRE_HOOK
+    custom_model_data: 16001
+    name: "<red><bold>Pet Unregister Token</bold></red>"
+    lore:
+      - "<gray>Used to unregister a pet.</gray>"
+      - "<dark_gray>Consumes on use.</dark_gray>"
+    flags: ["HIDE_ATTRIBUTES"]

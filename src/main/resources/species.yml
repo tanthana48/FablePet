@@ -1,0 +1,53 @@
+species:
+  slime:
+    pet_item:
+      material: SLIME_BALL
+      custom_model_data: 20001
+      name: "<green><bold>Slime Fable</bold></green> <gray>({pet_id})</gray>"
+      lore:
+        - "<gray>Species:</gray> <white>{species}</white> <gray>Star:</gray> <yellow>⭐{star}</yellow>"
+        - "<gray>Personality:</gray> <white>{personality}</white>"
+        - "<gray>Hunger:</gray> <white>{hunger}</white> <gray>Dirt:</gray> <white>{dirt}</white> <gray>Energy:</gray> <white>{energy}</white>"
+        - "<gray>Mood:</gray> <white>{mood}</white>"
+        - "<gray>Utility:</gray> <white>Mountable={utility_mountable}</white> <white>Pickup={utility_pickup}</white>"
+        - "<gray>Skill Slots:</gray> <white>{skill_slots}</white>"
+        - "<dark_gray>Stats:</dark_gray> <white>{stats_json}</white>"
+      flags: ["HIDE_ATTRIBUTES"]
+
+    star_pool: { "1": 60, "2": 25, "3": 10, "4": 4, "5": 1 }
+    personality_pool: { calm: 50, bold: 50 }
+    utility_roll:
+      mode: "independent"
+      mountable_chance: 0.10
+      pickup_chance: 0.20
+    skill_slots_by_star: { "1": 1, "2": 1, "3": 2, "4": 3, "5": 4 }
+    stats_by_star:
+      "1": { hp: "10..20", atk: "1..3" }
+      "2": { hp: "20..35", atk: "2..5" }
+      "3": { hp: "35..55", atk: "4..8" }
+      "4": { hp: "55..80", atk: "7..12" }
+      "5": { hp: "80..120", atk: "10..18" }
+
+  wolf:
+    pet_item:
+      material: BONE
+      custom_model_data: 20002
+      name: "<white><bold>Wolf Fable</bold></white> <gray>({pet_id})</gray>"
+      lore:
+        - "<gray>Species:</gray> <white>{species}</white> <gray>Star:</gray> <yellow>⭐{star}</yellow>"
+        - "<gray>Personality:</gray> <white>{personality}</white>"
+        - "<gray>Hunger:</gray> <white>{hunger}</white> <gray>Dirt:</gray> <white>{dirt}</white> <gray>Energy:</gray> <white>{energy}</white>"
+        - "<gray>Mood:</gray> <white>{mood}</white>"
+        - "<dark_gray>Stats:</dark_gray> <white>{stats_json}</white>"
+      flags: ["HIDE_ATTRIBUTES"]
+
+    star_pool: { "1": 50, "2": 30, "3": 15, "4": 4, "5": 1 }
+    personality_pool: { loyal: 70, fierce: 30 }
+    utility_roll: { mode: "forced_one" }
+    skill_slots_by_star: { "1": 1, "2": 2, "3": 3, "4": 4, "5": 5 }
+    stats_by_star:
+      "1": { hp: "15..25", atk: "2..4" }
+      "2": { hp: "25..40", atk: "4..7" }
+      "3": { hp: "40..65", atk: "7..11" }
+      "4": { hp: "65..95", atk: "10..16" }
+      "5": { hp: "95..140", atk: "15..24" }

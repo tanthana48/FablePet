@@ -1,0 +1,71 @@
+database:
+  jdbc_url: "jdbc:mysql://127.0.0.1:3306/fablepet?useSSL=false&serverTimezone=UTC"
+  username: "root"
+  password: "123"
+  pool:
+    maximum_pool_size: 10
+    minimum_idle: 2
+    connection_timeout_ms: 10000
+    leak_detection_ms: 0
+
+holograms:
+  update_interval_ticks: 20
+
+sanctuary:
+  mythic_id: "SanctuaryNPC"
+  protect_entity: true
+
+  placement_policy: "replace" # deny | replace | multiple
+  consume_totem_on_place: true
+
+  interact_non_owner: "deny" # deny | readonly | allow
+
+  hologram:
+    format: "<gold>Sanctuary</gold> <gray>Lv.{level}</gray>"
+    range: 24.0
+    height_offset: 2.2
+  level_caps:
+    active_residents:
+      "1": 2
+      "2": 3
+      "3": 4
+      "4": 5
+      "5": 6
+
+incubator:
+  tick_interval_ticks: 20
+  protect_egg_entity: true
+  egg_spawn:
+    y_offset: 0.8
+  egg_hologram:
+    range: 24.0
+    height_offset: 1.2
+
+pets:
+  protect_entities: true
+
+  defaults:
+    level: 1
+    exp: 0
+    hunger: 100
+    dirt: 0
+    energy: 100
+    mood: "NEUTRAL"
+
+  energy:
+    max: 100
+    drain_per_tick: 1
+    regen_per_tick: 1
+    recover_threshold_ratio: 0.8
+
+companion:
+  tick_interval_ticks: 20
+  follow:
+    max_distance: 12.0
+
+# Species -> companion entity MythicMob IDs
+species_entities:
+  slime:
+    mythicmob_id: "FableSlime"
+  wolf:
+    mythicmob_id: "FableWolf"

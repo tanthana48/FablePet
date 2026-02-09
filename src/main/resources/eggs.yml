@@ -1,0 +1,17 @@
+eggs:
+  starter:
+    hatch_time_seconds: 60
+
+    # Egg defines ONLY species pool, hatch time, egg entity pool, UI/messages.
+    species_pool:
+      slime: 70
+      wolf: 30
+
+    # Weighted MythicMob IDs for the egg entity shown during incubation.
+    egg_mythicmob_pool:
+      EggGreen: 70
+      EggBlue: 30
+
+    hologram:
+      incubating: "<gray>กำลังฟัก…</gray> <white>{time_left}</white>"
+      ready: "<green>ฟักสำเร็จ!</green> <yellow>กด Collect</yellow>"

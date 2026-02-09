@@ -1,0 +1,211 @@
+menus:
+  sanctuary_main:
+    title: "<gold>Sanctuary</gold> <gray>Lv.{level}</gray>"
+    size: 27
+    filler:
+      material: GRAY_STAINED_GLASS_PANE
+      name: "<dark_gray> </dark_gray>"
+      flags: ["HIDE_ATTRIBUTES"]
+      actions: { left: [], right: [] }
+    items:
+      incubator:
+        slot: 11
+        material: EGG
+        name: "<aqua><bold>Incubator</bold></aqua>"
+        lore: ["<gray>Incubate an egg.</gray>"]
+        actions: { left: ["OPEN incubator"], right: ["OPEN incubator"] }
+
+      pets:
+        slot: 13
+        material: BOOK
+        name: "<white><bold>Your Fables</bold></white>"
+        lore: ["<gray>View your pets.</gray>"]
+        actions: { left: ["OPEN pet_list"], right: ["OPEN pet_list"] }
+
+      register:
+        slot: 17
+        material: ANVIL
+        name: "<yellow><bold>Register Pet</bold></yellow>"
+        lore: [ "<gray>Register a traded pet item.</gray>" ]
+        actions: { left: [ "OPEN pet_register" ], right: [ "OPEN pet_register" ] }
+
+      remove:
+        slot: 15
+        material: BARRIER
+        name: "<red><bold>Remove Sanctuary</bold></red>"
+        lore: ["<gray>Requires confirmation.</gray>"]
+        actions: { left: ["SANCTUARY_REMOVE_REQUEST"], right: ["SANCTUARY_REMOVE_REQUEST"] }
+
+      close:
+        slot: 26
+        material: OAK_DOOR
+        name: "<white>Close</white>"
+        actions: { left: ["CLOSE"], right: ["CLOSE"] }
+
+  incubator:
+    title: "<aqua><bold>Incubator</bold></aqua>"
+    size: 27
+    filler:
+      material: LIGHT_BLUE_STAINED_GLASS_PANE
+      name: "<dark_gray> </dark_gray>"
+      flags: ["HIDE_ATTRIBUTES"]
+      actions: { left: [], right: [] }
+    items:
+      input_label:
+        slot: 4
+        material: NAME_TAG
+        name: "<white>Egg Slot</white>"
+        lore: ["<gray>Place an egg in slot 13.</gray>"]
+        actions: { left: [], right: [] }
+
+      confirm:
+        slot: 11
+        material: LIME_CONCRETE
+        name: "<green><bold>Confirm</bold></green>"
+        lore: ["<gray>Start incubation.</gray>"]
+        actions: { left: ["INCUBATOR_CONFIRM"], right: ["INCUBATOR_CONFIRM"] }
+
+      egg_slot_decor:
+        slot: 13
+        material: WHITE_STAINED_GLASS_PANE
+        name: "<dark_gray>(Place egg here)</dark_gray>"
+        actions: { left: [], right: [] }
+
+      cancel:
+        slot: 15
+        material: RED_CONCRETE
+        name: "<red><bold>Cancel</bold></red>"
+        lore: ["<gray>Only works before incubation starts.</gray>"]
+        actions: { left: ["INCUBATOR_CANCEL"], right: ["INCUBATOR_CANCEL"] }
+
+      collect:
+        slot: 22
+        material: CHEST
+        name: "<yellow><bold>Collect</bold></yellow>"
+        lore: ["<gray>Collect when ready.</gray>"]
+        actions: { left: ["INCUBATOR_COLLECT"], right: ["INCUBATOR_COLLECT"] }
+
+      back:
+        slot: 26
+        material: ARROW
+        name: "<white>Back</white>"
+        actions: { left: ["OPEN sanctuary_main"], right: ["OPEN sanctuary_main"] }
+
+  pet_register:
+    title: "<yellow><bold>Register Pet</bold></yellow>"
+    size: 27
+    filler:
+      material: BLACK_STAINED_GLASS_PANE
+      name: "<dark_gray> </dark_gray>"
+      actions: { left: [], right: [] }
+    items:
+      input_label:
+        slot: 4
+        material: NAME_TAG
+        name: "<white>Pet Item Slot</white>"
+        lore: ["<gray>Place a pet item in slot 13.</gray>"]
+        actions: { left: [], right: [] }
+
+      input_slot_decor:
+        slot: 13
+        material: WHITE_STAINED_GLASS_PANE
+        name: "<dark_gray>(Place pet item here)</dark_gray>"
+        actions: { left: [], right: [] }
+
+      register_btn:
+        slot: 15
+        material: LIME_CONCRETE
+        name: "<green><bold>Register</bold></green>"
+        actions: { left: ["PET_REGISTER"], right: ["PET_REGISTER"] }
+
+      back:
+        slot: 26
+        material: ARROW
+        name: "<white>Back</white>"
+        actions: { left: ["OPEN sanctuary_main"], right: ["OPEN sanctuary_main"] }
+
+  pet_list:
+    title: "<white><bold>Your Fables</bold></white>"
+    size: 54
+    filler:
+      material: BLACK_STAINED_GLASS_PANE
+      name: "<dark_gray> </dark_gray>"
+      actions: { left: [], right: [] }
+    dynamic:
+      pet_slots: [10,11,12,13,14,15,16,19,20,21,22,23,24,25,28,29,30,31,32,33,34]
+    items:
+      back:
+        slot: 49
+        material: ARROW
+        name: "<white>Back</white>"
+        actions: { left: ["OPEN sanctuary_main"], right: ["OPEN sanctuary_main"] }
+
+  pet_detail:
+    title: "<aqua><bold>Fable Detail</bold></aqua>"
+    size: 27
+    filler:
+      material: GRAY_STAINED_GLASS_PANE
+      name: "<dark_gray> </dark_gray>"
+      actions: { left: [], right: [] }
+    dynamic:
+      info_slot: 13
+    items:
+      activate_resident:
+        slot: 10
+        material: LIME_DYE
+        name: "<green>Activate Resident</green>"
+        actions: { left: ["PET_ACTIVATE_RESIDENT"], right: ["PET_ACTIVATE_RESIDENT"] }
+
+      deactivate_resident:
+        slot: 11
+        material: GRAY_DYE
+        name: "<gray>Deactivate Resident</gray>"
+        actions: { left: ["PET_DEACTIVATE_RESIDENT"], right: ["PET_DEACTIVATE_RESIDENT"] }
+
+      set_companion:
+        slot: 14
+        material: LEAD
+        name: "<yellow>Set Companion</yellow>"
+        actions: { left: ["PET_SET_COMPANION"], right: ["PET_SET_COMPANION"] }
+
+      unset_companion:
+        slot: 15
+        material: STRING
+        name: "<gray>Unset Companion</gray>"
+        actions: { left: ["PET_UNSET_COMPANION"], right: ["PET_UNSET_COMPANION"] }
+
+      unregister:
+        slot: 22
+        material: BARRIER
+        name: "<red><bold>Unregister</bold></red>"
+        lore:
+          - "<gray>Requires Pet Unregister Token.</gray>"
+          - "<gray>Pet becomes tradeable item.</gray>"
+        actions: { left: ["PET_UNREGISTER"], right: ["PET_UNREGISTER"] }
+
+      back:
+        slot: 26
+        material: ARROW
+        name: "<white>Back</white>"
+        actions: { left: ["OPEN pet_list"], right: ["OPEN pet_list"] }
+  sanctuary_remove_confirm:
+    title: "<red><bold>Confirm Remove?</bold></red>"
+    size: 27
+    filler:
+      material: BLACK_STAINED_GLASS_PANE
+      name: "<dark_gray> </dark_gray>"
+      flags: ["HIDE_ATTRIBUTES"]
+      actions: { left: [], right: [] }
+    items:
+      confirm:
+        slot: 11
+        material: LIME_CONCRETE
+        name: "<green><bold>CONFIRM</bold></green>"
+        lore: ["<gray>This will despawn the Sanctuary.</gray>", "<gray>Totem will be returned.</gray>"]
+        actions: { left: ["SANCTUARY_REMOVE_CONFIRM"], right: ["SANCTUARY_REMOVE_CONFIRM"] }
+
+      cancel:
+        slot: 15
+        material: RED_CONCRETE
+        name: "<red><bold>CANCEL</bold></red>"
+        actions: { left: ["SANCTUARY_REMOVE_CANCEL"], right: ["SANCTUARY_REMOVE_CANCEL"] }
